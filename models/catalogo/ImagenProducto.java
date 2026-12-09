@@ -29,6 +29,12 @@ public class ImagenProducto {
     @Column(name = "orden", nullable = false)
     private Integer orden;
 
+    @ManyToOne
+    @JoinColumn(name = "id_producto")
+    @JsonBackReference(value = "imagenesProducto-producto")  
+    private Producto producto;
+
+    
 
     public ImagenProducto() {
     }
