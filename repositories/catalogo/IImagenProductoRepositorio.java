@@ -16,4 +16,6 @@ public interface IImagenProductoRepositorio extends JpaRepository<ImagenProducto
 
     List<ImagenProducto> findByTextoAlternativoContainingIgnoreCase(String texto);
 
+    boolean existsByProductoIdAndEsPrincipalTrue(UUID idProducto);
+
 }
